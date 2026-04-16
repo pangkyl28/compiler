@@ -1,0 +1,9 @@
+(@main
+  (@main
+    0
+    0
+    :loop
+    goto :loop
+    return
+  )
+)

@@ -1,0 +1,18 @@
+(@main
+  (@main
+    0
+    0
+    rax <- 5
+    rbx <- rax
+    rax += 10
+    rax += rbx
+    rax -= 3
+    rax *= rbx
+    rax &= rbx
+    rax <<= rcx
+    rax <<= 2
+    rax >>= rcx
+    rax >>= 1
+    return
+  )
+)

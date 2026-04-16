@@ -1,0 +1,10 @@
+(@main
+    (@main
+        0 0
+        rax <- rdi
+        rax <- 5
+        rax <- -3
+        rax <- 0
+        return
+    )
+)

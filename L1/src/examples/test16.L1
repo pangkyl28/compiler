@@ -1,0 +1,9 @@
+(@main
+  (@main
+    0
+    0
+    mem rsp 8 += 5
+    mem rsp 16 -= rax
+    return
+  )
+)

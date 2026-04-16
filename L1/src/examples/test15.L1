@@ -1,0 +1,9 @@
+(@main
+  (@main
+    0
+    0
+    call rax 2
+    call @foo 3
+    return
+  )
+)

@@ -1,0 +1,8 @@
+(@main
+  (@main
+    0
+    0
+    rax @ rbx r10 3
+    return
+  )
+)

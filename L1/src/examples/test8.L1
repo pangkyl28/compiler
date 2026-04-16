@@ -1,0 +1,10 @@
+(@main
+  (@main
+    0
+    0
+    rax <- :loop
+    rbx <- @main
+    :loop
+    return
+  )
+)

@@ -1,0 +1,14 @@
+(@main
+  (@main
+    0
+    0
+    call print 1
+    call input 0
+    call allocate 2
+    call tuple-error 3
+    call tensor-error 4
+    call tensor-error 3
+    call tensor-error 1
+    return
+  )
+)

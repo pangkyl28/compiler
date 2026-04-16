@@ -1,0 +1,10 @@
+(@main
+  (@main
+    0
+    0
+    :start
+    rax <- 5
+    :done
+    return
+  )
+)

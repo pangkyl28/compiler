@@ -1,0 +1,13 @@
+(@main
+  (@f
+    0
+    0
+    return
+  )
+  (@g
+    1
+    2
+    rax <- 7
+    return
+  )
+)

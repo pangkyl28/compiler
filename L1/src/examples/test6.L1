@@ -1,0 +1,11 @@
+(@main
+  (@main
+    0
+    0
+    rax <- 5
+    rbx <- rax
+    rbx += 3
+    rcx <<= 1
+    return
+  )
+)
